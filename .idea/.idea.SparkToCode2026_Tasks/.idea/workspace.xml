@@ -22,7 +22,9 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="" />
+    <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -57,6 +59,10 @@
     <setting file="file://$PROJECT_DIR$/Task3/Program.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Task5/Program.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
+  <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
+  <component name="KubernetesApiProvider"><![CDATA[{
+  "isMigrated": true
+}]]></component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -87,13 +93,19 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "Database-Mapping-ERD-to-Relational-Mapping",
+    "git-widget-placeholder": "SQL-Implementation",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settings.ide.settings.uml",
     "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "TEXT"
+    ]
   }
 }]]></component>
   <component name="RunManager" selected=".NET Project.Banking_Management_Console_App">
@@ -279,22 +291,6 @@
       <workItem from="1783528451502" duration="4041000" />
       <workItem from="1783569461032" duration="9279000" />
       <workItem from="1784064167188" duration="14461000" />
-    </task>
-    <task id="LOCAL-00056" summary="restore Task5.csproj">
-      <option name="closed" value="true" />
-      <created>1783553615965</created>
-      <option name="number" value="00056" />
-      <option name="presentableId" value="LOCAL-00056" />
-      <option name="project" value="LOCAL" />
-      <updated>1783553615965</updated>
-    </task>
-    <task id="LOCAL-00057" summary="commiting untracked files">
-      <option name="closed" value="true" />
-      <created>1783553787926</created>
-      <option name="number" value="00057" />
-      <option name="presentableId" value="LOCAL-00057" />
-      <option name="project" value="LOCAL" />
-      <updated>1783553787926</updated>
     </task>
     <task id="LOCAL-00058" summary="added project files">
       <option name="closed" value="true" />
@@ -672,7 +668,23 @@
       <option name="project" value="LOCAL" />
       <updated>1784712385949</updated>
     </task>
-    <option name="localTasksCounter" value="105" />
+    <task id="LOCAL-00105" summary="created project files">
+      <option name="closed" value="true" />
+      <created>1785096129766</created>
+      <option name="number" value="00105" />
+      <option name="presentableId" value="LOCAL-00105" />
+      <option name="project" value="LOCAL" />
+      <updated>1785096129766</updated>
+    </task>
+    <task id="LOCAL-00106" summary="PART 1 - DATABASE &amp; TABLE CREATION">
+      <option name="closed" value="true" />
+      <created>1785168446163</created>
+      <option name="number" value="00106" />
+      <option name="presentableId" value="LOCAL-00106" />
+      <option name="project" value="LOCAL" />
+      <updated>1785168446163</updated>
+    </task>
+    <option name="localTasksCounter" value="107" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -693,8 +705,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="1- class BankAccount" />
-    <MESSAGE value="2- class Student" />
     <MESSAGE value="3- class Product" />
     <MESSAGE value="created  two BankAccount objects, two Student objects, and two Product objects" />
     <MESSAGE value="Case 1 - View Account Details" />
@@ -708,7 +718,6 @@
     <MESSAGE value="Case 7 - Compare Two Account Balances" />
     <MESSAGE value="Case 8 - Restock Product &amp; Stock Level Check" />
     <MESSAGE value="Case 9 - Transfer Between Accounts" />
-    <MESSAGE value="created project files" />
     <MESSAGE value="created class Room" />
     <MESSAGE value="created class guest" />
     <MESSAGE value="System Lists — declare at the top of Main()" />
@@ -718,7 +727,10 @@
     <MESSAGE value="added Airline Information System ERD" />
     <MESSAGE value="College Management System – Requirement ERD" />
     <MESSAGE value="redid the ERD'S" />
-    <option name="LAST_COMMIT_MESSAGE" value="redid the ERD'S" />
+    <MESSAGE value="created project files" />
+    <MESSAGE value="PART 1 - DATABASE &amp; TABLE CREATION + Part 2 — Referential Integrity &amp; Constraints" />
+    <MESSAGE value="PART 1 - DATABASE &amp; TABLE CREATION + Part 2 — Referential Integrity &amp; Constraints" />
+    <option name="LAST_COMMIT_MESSAGE" value="PART 1 - DATABASE &amp; TABLE CREATION + Part 2 — Referential Integrity &amp; Constraints" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
