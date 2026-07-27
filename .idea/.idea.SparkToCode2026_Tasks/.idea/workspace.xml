@@ -23,8 +23,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/DatabaseTasks/CompanyDatabase.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/sqldialects.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DatabaseTasks/CompanyDatabase.sql" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,6 +104,11 @@
     "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "RiderPMCOptionsPageId",
     "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "com.intellij.ide.scratch.ScratchImplUtil$2/New Scratch File": [
+      "TEXT"
+    ]
   }
 }]]></component>
   <component name="RunManager" selected=".NET Project.Banking_Management_Console_App">
@@ -287,14 +294,6 @@
       <workItem from="1783528451502" duration="4041000" />
       <workItem from="1783569461032" duration="9279000" />
       <workItem from="1784064167188" duration="14461000" />
-    </task>
-    <task id="LOCAL-00056" summary="restore Task5.csproj">
-      <option name="closed" value="true" />
-      <created>1783553615965</created>
-      <option name="number" value="00056" />
-      <option name="presentableId" value="LOCAL-00056" />
-      <option name="project" value="LOCAL" />
-      <updated>1783553615965</updated>
     </task>
     <task id="LOCAL-00057" summary="commiting untracked files">
       <option name="closed" value="true" />
@@ -680,7 +679,15 @@
       <option name="project" value="LOCAL" />
       <updated>1784712385949</updated>
     </task>
-    <option name="localTasksCounter" value="105" />
+    <task id="LOCAL-00105" summary="created project files">
+      <option name="closed" value="true" />
+      <created>1785096129766</created>
+      <option name="number" value="00105" />
+      <option name="presentableId" value="LOCAL-00105" />
+      <option name="project" value="LOCAL" />
+      <updated>1785096129766</updated>
+    </task>
+    <option name="localTasksCounter" value="106" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -716,7 +723,6 @@
     <MESSAGE value="Case 7 - Compare Two Account Balances" />
     <MESSAGE value="Case 8 - Restock Product &amp; Stock Level Check" />
     <MESSAGE value="Case 9 - Transfer Between Accounts" />
-    <MESSAGE value="created project files" />
     <MESSAGE value="created class Room" />
     <MESSAGE value="created class guest" />
     <MESSAGE value="System Lists — declare at the top of Main()" />
@@ -726,7 +732,8 @@
     <MESSAGE value="added Airline Information System ERD" />
     <MESSAGE value="College Management System – Requirement ERD" />
     <MESSAGE value="redid the ERD'S" />
-    <option name="LAST_COMMIT_MESSAGE" value="redid the ERD'S" />
+    <MESSAGE value="created project files" />
+    <option name="LAST_COMMIT_MESSAGE" value="created project files" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
