@@ -1,9 +1,12 @@
-﻿namespace EFCoreProject;
+﻿using EFCoreProject.Models;
 
-class Program
+namespace EFCoreProject;
+
+public class Program
 {
     static void Main(string[] args)
-    {
-        Console.WriteLine("Hello, World!");
+    { 
+        ProjectContext context  = new ProjectContext();
     }
 }
+

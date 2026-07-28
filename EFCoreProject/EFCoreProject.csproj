@@ -21,6 +21,7 @@
     </ItemGroup>
 
     <ItemGroup>
+      <Folder Include="ERD &amp; Mapping\" />
       <Folder Include="Models\" />
     </ItemGroup>
 
