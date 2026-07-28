@@ -1,18 +1,20 @@
-namespace ECommerceApp.Models;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
-public class Review
+namespace ECommerceApp.Models
 {
-    public int ReviewId { get; set; }
+    public class Review
+    {
+        [Key] public int ReviewId { get; set; }
 
-    public int Rating { get; set; }
+        public int Rating { get; set; }
 
-    public string Comment { get; set; }
+        public string Comment { get; set; }
 
-    public DateTime ReviewDate { get; set; }
+        public DateTime ReviewDate { get; set; }
 
-    // Foreign Key
-    public int OrderId { get; set; }
+        [ForeignKey("Order")] public int OrderId { get; set; }
 
-    // Navigation Property
-    public Order Order { get; set; }
+        public Order Order { get; set; }
+    }
 }

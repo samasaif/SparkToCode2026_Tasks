@@ -1,24 +1,27 @@
-namespace ECommerceApp.Models;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
-public class Order
+namespace ECommerceApp.Models
 {
-    public int OrderId { get; set; }
+    public class Order
+    {
+        [Key] public int OrderId { get; set; }
 
-    public DateTime OrderDate { get; set; }
+        public DateTime OrderDate { get; set; }
 
-    public decimal TotalAmount { get; set; }
+        public decimal TotalAmount { get; set; }
 
-    public string Status { get; set; }
+        public string Status { get; set; }
 
-    // Foreign Key
-    public int UserId { get; set; }
+        // User (1:M)
+        [ForeignKey("User")] public int UserId { get; set; }
 
-    // Navigation Property
-    public User User { get; set; }
+        public User User { get; set; }
 
-    // Navigation Property
-    public Review Review { get; set; }
+        // Review (1:1)
+        public Review Review { get; set; }
 
-    // Navigation Property
-    public List<OrderProduct> OrderProducts { get; set; } = new();
+        // Product (M:M)
+        public List<OrderProduct> OrderProducts { get; set; }
+    }
 }

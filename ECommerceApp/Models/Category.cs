@@ -1,13 +1,16 @@
-namespace ECommerceApp.Models;
+using System.ComponentModel.DataAnnotations;
 
-public class Category
+namespace ECommerceApp.Models
 {
-    public int CategoryId { get; set; }
+    public class Category
+    {
+        [Key] public int CategoryId { get; set; }
 
-    public string CategoryName { get; set; }
+        public string CategoryName { get; set; }
 
-    public string Description { get; set; }
+        public string Description { get; set; }
 
-    // Navigation Property
-    public List<Product> Products { get; set; } = new();
+        // Navigation Property - Has (1:M)
+        public List<Product> Products { get; set; }
+    }
 }

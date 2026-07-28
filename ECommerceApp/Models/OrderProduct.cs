@@ -1,16 +1,18 @@
-namespace ECommerceApp.Models;
+using Microsoft.EntityFrameworkCore;
+using System.ComponentModel.DataAnnotations.Schema;
 
-public class OrderProduct
+namespace ECommerceApp.Models
 {
-    // Composite Key
-    public int OrderId { get; set; }
+    public class OrderProduct
+    {
+        [ForeignKey("Order")] public int OrderId { get; set; }
 
-    public int ProductId { get; set; }
+        public Order Order { get; set; }
 
-    public int Quantity { get; set; }
+        [ForeignKey("Product")] public int ProductId { get; set; }
 
-    // Navigation Properties
-    public Order Order { get; set; }
+        public Product Product { get; set; }
 
-    public Product Product { get; set; }
+        public int Quantity { get; set; }
+    }
 }

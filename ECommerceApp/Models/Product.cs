@@ -1,23 +1,26 @@
-namespace ECommerceApp.Models;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
-public class Product
+namespace ECommerceApp.Models
 {
-    public int ProductId { get; set; }
+    public class Product
+    {
+        [Key] public int ProductId { get; set; }
 
-    public string ProductName { get; set; }
+        public string ProductName { get; set; }
 
-    public string Description { get; set; }
+        public string Description { get; set; }
 
-    public decimal Price { get; set; }
+        public decimal Price { get; set; }
 
-    public int Stock { get; set; }
+        public int Stock { get; set; }
 
-    // Foreign Key
-    public int CategoryId { get; set; }
+        // Category (1:M)
+        [ForeignKey("Category")] public int CategoryId { get; set; }
 
-    // Navigation Property
-    public Category Category { get; set; }
+        public Category Category { get; set; }
 
-    // Navigation Property
-    public List<OrderProduct> OrderProducts { get; set; } = new();
+        // Order M:M
+        public List<OrderProduct> OrderProducts { get; set; }
+    }
 }

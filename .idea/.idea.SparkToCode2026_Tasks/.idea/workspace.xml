@@ -25,6 +25,11 @@
   <component name="ChangeListManager">
     <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Category.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Category.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Order.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Order.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/OrderProduct.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/OrderProduct.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Product.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Product.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Review.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Review.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/User.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/User.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -323,46 +328,6 @@
       <workItem from="1783528451502" duration="4041000" />
       <workItem from="1783569461032" duration="9279000" />
       <workItem from="1784064167188" duration="14461000" />
-    </task>
-    <task id="LOCAL-00064" summary="Service 5 - Transfer Amount">
-      <option name="closed" value="true" />
-      <created>1783574119676</created>
-      <option name="number" value="00064" />
-      <option name="presentableId" value="LOCAL-00064" />
-      <option name="project" value="LOCAL" />
-      <updated>1783574119676</updated>
-    </task>
-    <task id="LOCAL-00065" summary="chose two more services (6,7)">
-      <option name="closed" value="true" />
-      <created>1783574391183</created>
-      <option name="number" value="00065" />
-      <option name="presentableId" value="LOCAL-00065" />
-      <option name="project" value="LOCAL" />
-      <updated>1783574391183</updated>
-    </task>
-    <task id="LOCAL-00066" summary="Service 6 - List All Accounts">
-      <option name="closed" value="true" />
-      <created>1783574569614</created>
-      <option name="number" value="00066" />
-      <option name="presentableId" value="LOCAL-00066" />
-      <option name="project" value="LOCAL" />
-      <updated>1783574569614</updated>
-    </task>
-    <task id="LOCAL-00067" summary="Service 7 - Search Accounts by Customer Name">
-      <option name="closed" value="true" />
-      <created>1783575014985</created>
-      <option name="number" value="00067" />
-      <option name="presentableId" value="LOCAL-00067" />
-      <option name="project" value="LOCAL" />
-      <updated>1783575014985</updated>
-    </task>
-    <task id="LOCAL-00068" summary="add services 6 &amp; 7 in the menu">
-      <option name="closed" value="true" />
-      <created>1783575139145</created>
-      <option name="number" value="00068" />
-      <option name="presentableId" value="LOCAL-00068" />
-      <option name="project" value="LOCAL" />
-      <updated>1783575139145</updated>
     </task>
     <task id="LOCAL-00069" summary="changed catch (Exception) to catch (FormatException) and added 'return' to some functions">
       <option name="closed" value="true" />
@@ -716,7 +681,47 @@
       <option name="project" value="LOCAL" />
       <updated>1785280194582</updated>
     </task>
-    <option name="localTasksCounter" value="113" />
+    <task id="LOCAL-00113" summary="Category.cs">
+      <option name="closed" value="true" />
+      <created>1785280257590</created>
+      <option name="number" value="00113" />
+      <option name="presentableId" value="LOCAL-00113" />
+      <option name="project" value="LOCAL" />
+      <updated>1785280257590</updated>
+    </task>
+    <task id="LOCAL-00114" summary="Product.cs">
+      <option name="closed" value="true" />
+      <created>1785280300220</created>
+      <option name="number" value="00114" />
+      <option name="presentableId" value="LOCAL-00114" />
+      <option name="project" value="LOCAL" />
+      <updated>1785280300220</updated>
+    </task>
+    <task id="LOCAL-00115" summary="Order.cs">
+      <option name="closed" value="true" />
+      <created>1785280338909</created>
+      <option name="number" value="00115" />
+      <option name="presentableId" value="LOCAL-00115" />
+      <option name="project" value="LOCAL" />
+      <updated>1785280338909</updated>
+    </task>
+    <task id="LOCAL-00116" summary="Review.cs">
+      <option name="closed" value="true" />
+      <created>1785280370659</created>
+      <option name="number" value="00116" />
+      <option name="presentableId" value="LOCAL-00116" />
+      <option name="project" value="LOCAL" />
+      <updated>1785280370659</updated>
+    </task>
+    <task id="LOCAL-00117" summary="OrderProduct.cs">
+      <option name="closed" value="true" />
+      <created>1785280399353</created>
+      <option name="number" value="00117" />
+      <option name="presentableId" value="LOCAL-00117" />
+      <option name="project" value="LOCAL" />
+      <updated>1785280399353</updated>
+    </task>
+    <option name="localTasksCounter" value="118" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -737,11 +742,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="Case 4 - Make a Withdrawal" />
-    <MESSAGE value="Case 5 - View Product Details" />
-    <MESSAGE value="Case 6 - Register a Student" />
-    <MESSAGE value="set up the cases" />
-    <MESSAGE value="Case 7 - Compare Two Account Balances" />
     <MESSAGE value="Case 8 - Restock Product &amp; Stock Level Check" />
     <MESSAGE value="Case 9 - Transfer Between Accounts" />
     <MESSAGE value="created class Room" />
@@ -762,7 +762,12 @@
     <MESSAGE value="renammed to ECommerceApp and added the database mapping" />
     <MESSAGE value="Created the folders" />
     <MESSAGE value="User.cs implemented" />
-    <option name="LAST_COMMIT_MESSAGE" value="User.cs implemented" />
+    <MESSAGE value="Category.cs" />
+    <MESSAGE value="Product.cs" />
+    <MESSAGE value="Order.cs" />
+    <MESSAGE value="Review.cs" />
+    <MESSAGE value="OrderProduct.cs" />
+    <option name="LAST_COMMIT_MESSAGE" value="OrderProduct.cs" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
