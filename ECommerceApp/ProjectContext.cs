@@ -1,10 +1,10 @@
-using EFCoreProject.Models;
+using ECommerceApp.Models;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace EFCoreProject
+namespace ECommerceApp
 {
     public class ProjectContext : DbContext //oop inhertance
     {

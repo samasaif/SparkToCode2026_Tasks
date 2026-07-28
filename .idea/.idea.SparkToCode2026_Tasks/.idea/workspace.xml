@@ -24,12 +24,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/EFCoreProject/ProjectContext.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/dataSources.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/dataSources.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/sqldialects.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/sqldialects.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EFCoreProject/EFCoreProject.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/EFCoreProject/EFCoreProject.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/EFCoreProject/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/EFCoreProject/Program.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ECommerceApp/ECommerceApp.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EFCoreProject/EFCoreProject.csproj" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/EFCoreProject/ERD &amp; Mapping/E-Commerce System-ERD.png" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/ERD &amp; Mapping/E-Commerce System-ERD.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EFCoreProject/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EFCoreProject/ProjectContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/ProjectContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SparkToCode2026_Tasks.sln" beforeDir="false" afterPath="$PROJECT_DIR$/SparkToCode2026_Tasks.sln" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -150,7 +150,7 @@
       <option name="USE_MONO" value="0" />
       <option name="RUNTIME_ARGUMENTS" value="" />
       <option name="AUTO_ATTACH_CHILDREN" value="0" />
-      <option name="PROJECT_PATH" value="$PROJECT_DIR$/EFCoreProject/EFCoreProject.csproj" />
+      <option name="PROJECT_PATH" value="$PROJECT_DIR$/ECommerceApp/ECommerceApp.csproj" />
       <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
       <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
       <option name="PROJECT_WORKING_DIRECTORY_TRACKING" value="1" />
@@ -321,14 +321,6 @@
       <workItem from="1783528451502" duration="4041000" />
       <workItem from="1783569461032" duration="9279000" />
       <workItem from="1784064167188" duration="14461000" />
-    </task>
-    <task id="LOCAL-00060" summary="Service 1 - Add New Account">
-      <option name="closed" value="true" />
-      <created>1783572423801</created>
-      <option name="number" value="00060" />
-      <option name="presentableId" value="LOCAL-00060" />
-      <option name="project" value="LOCAL" />
-      <updated>1783572423802</updated>
     </task>
     <task id="LOCAL-00061" summary="Service 2 - Deposit Money">
       <option name="closed" value="true" />
@@ -714,7 +706,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785181131171</updated>
     </task>
-    <option name="localTasksCounter" value="109" />
+    <task id="LOCAL-00109" summary="set up some of the code + erd">
+      <option name="closed" value="true" />
+      <created>1785274268529</created>
+      <option name="number" value="00109" />
+      <option name="presentableId" value="LOCAL-00109" />
+      <option name="project" value="LOCAL" />
+      <updated>1785274268529</updated>
+    </task>
+    <option name="localTasksCounter" value="110" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -735,7 +735,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="Case 1 - View Account Details" />
     <MESSAGE value="Case 2 - Update Student Address" />
     <MESSAGE value="Case 3 - Make a Deposit &amp; adjusted case 2" />
     <MESSAGE value="added seperation &quot;comment&quot;" />
@@ -760,7 +759,8 @@
     <MESSAGE value="PART 1 - DATABASE &amp; TABLE CREATION + Part 2 — Referential Integrity &amp; Constraints" />
     <MESSAGE value="add project files" />
     <MESSAGE value="added the packages needed and the models folder" />
-    <option name="LAST_COMMIT_MESSAGE" value="added the packages needed and the models folder" />
+    <MESSAGE value="set up some of the code + erd" />
+    <option name="LAST_COMMIT_MESSAGE" value="set up some of the code + erd" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

@@ -1,6 +1,6 @@
-﻿using EFCoreProject.Models;
+﻿using ECommerceApp.Models;
 
-namespace EFCoreProject;
+namespace ECommerceApp;
 
 public class Program
 {
