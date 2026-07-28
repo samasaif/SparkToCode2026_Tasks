@@ -1,8 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
-
-namespace ECommerceApp.Models
-{
+namespace ECommerceApp.Models {
     public class Order
     {
         [Key] public int OrderId { get; set; }

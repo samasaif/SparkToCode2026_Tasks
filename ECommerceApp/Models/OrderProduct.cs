@@ -1,8 +1,9 @@
-using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations.Schema;
+using Microsoft.EntityFrameworkCore;
 
 namespace ECommerceApp.Models
 {
+    [PrimaryKey(nameof(OrderId), nameof(ProductId))]
     public class OrderProduct
     {
         [ForeignKey("Order")] public int OrderId { get; set; }

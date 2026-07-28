@@ -24,12 +24,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Category.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Category.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Order.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Order.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/OrderProduct.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/OrderProduct.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Product.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Product.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Review.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Review.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/User.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/User.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -328,14 +324,6 @@
       <workItem from="1783528451502" duration="4041000" />
       <workItem from="1783569461032" duration="9279000" />
       <workItem from="1784064167188" duration="14461000" />
-    </task>
-    <task id="LOCAL-00069" summary="changed catch (Exception) to catch (FormatException) and added 'return' to some functions">
-      <option name="closed" value="true" />
-      <created>1783579941609</created>
-      <option name="number" value="00069" />
-      <option name="presentableId" value="LOCAL-00069" />
-      <option name="project" value="LOCAL" />
-      <updated>1783579941609</updated>
     </task>
     <task id="LOCAL-00070" summary="switched between case 6 &amp; 7 in the switch-case">
       <option name="closed" value="true" />
@@ -721,7 +709,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785280399353</updated>
     </task>
-    <option name="localTasksCounter" value="118" />
+    <task id="LOCAL-00118" summary="modified the model codes">
+      <option name="closed" value="true" />
+      <created>1785281890385</created>
+      <option name="number" value="00118" />
+      <option name="presentableId" value="LOCAL-00118" />
+      <option name="project" value="LOCAL" />
+      <updated>1785281890385</updated>
+    </task>
+    <option name="localTasksCounter" value="119" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -742,7 +738,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="Case 8 - Restock Product &amp; Stock Level Check" />
     <MESSAGE value="Case 9 - Transfer Between Accounts" />
     <MESSAGE value="created class Room" />
     <MESSAGE value="created class guest" />
@@ -767,7 +762,8 @@
     <MESSAGE value="Order.cs" />
     <MESSAGE value="Review.cs" />
     <MESSAGE value="OrderProduct.cs" />
-    <option name="LAST_COMMIT_MESSAGE" value="OrderProduct.cs" />
+    <MESSAGE value="modified the model codes" />
+    <option name="LAST_COMMIT_MESSAGE" value="modified the model codes" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
