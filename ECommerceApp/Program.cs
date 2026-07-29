@@ -132,7 +132,22 @@ namespace ECommerceApp
 
         static void AddCategory()
         {
-            // TODO: implement
+            Console.Write("Category Name: ");
+            string name = Console.ReadLine();
+
+            Console.Write("Description: ");
+            string description = Console.ReadLine();
+
+            Category category = new Category
+            {
+                CategoryName = name,
+                Description = description
+            };
+
+            context.Categories.Add(category);
+            context.SaveChanges();
+
+            Console.WriteLine("Category added successfully!");
         }
 
         static void AddProduct()
