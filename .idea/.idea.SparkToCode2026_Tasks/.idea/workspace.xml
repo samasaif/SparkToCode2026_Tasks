@@ -24,6 +24,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SparkToCode2026_Tasks/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ECommerceApp/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Program.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -323,22 +324,6 @@
       <workItem from="1783528451502" duration="4041000" />
       <workItem from="1783569461032" duration="9279000" />
       <workItem from="1784064167188" duration="14461000" />
-    </task>
-    <task id="LOCAL-00072" summary="fixed service 5 to prevent transferring between the same account">
-      <option name="closed" value="true" />
-      <created>1783581338988</created>
-      <option name="number" value="00072" />
-      <option name="presentableId" value="LOCAL-00072" />
-      <option name="project" value="LOCAL" />
-      <updated>1783581338988</updated>
-    </task>
-    <task id="LOCAL-00073" summary="moved !found outside the loop in SearchCustomer()">
-      <option name="closed" value="true" />
-      <created>1783581444937</created>
-      <option name="number" value="00073" />
-      <option name="presentableId" value="LOCAL-00073" />
-      <option name="project" value="LOCAL" />
-      <updated>1783581444937</updated>
     </task>
     <task id="LOCAL-00074" summary="wont allow 0 deposit in AddAccount()">
       <option name="closed" value="true" />
@@ -716,7 +701,23 @@
       <option name="project" value="LOCAL" />
       <updated>1785363449552</updated>
     </task>
-    <option name="localTasksCounter" value="121" />
+    <task id="LOCAL-00121" summary="copy pasted the given code from the task">
+      <option name="closed" value="true" />
+      <created>1785364783392</created>
+      <option name="number" value="00121" />
+      <option name="presentableId" value="LOCAL-00121" />
+      <option name="project" value="LOCAL" />
+      <updated>1785364783392</updated>
+    </task>
+    <task id="LOCAL-00122" summary="1. Register New User Function">
+      <option name="closed" value="true" />
+      <created>1785365076389</created>
+      <option name="number" value="00122" />
+      <option name="presentableId" value="LOCAL-00122" />
+      <option name="project" value="LOCAL" />
+      <updated>1785365076389</updated>
+    </task>
+    <option name="localTasksCounter" value="123" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -737,8 +738,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="created class guest" />
-    <MESSAGE value="System Lists — declare at the top of Main()" />
     <MESSAGE value="Pre-load rooms, and changed the room list to static" />
     <MESSAGE value="Main Menu Blueprint" />
     <MESSAGE value="switch case" />
@@ -762,7 +761,9 @@
     <MESSAGE value="modified the model codes" />
     <MESSAGE value="modified the Order.cs and OrderProduct.cs" />
     <MESSAGE value="edit EF Core models, DbContext, and initial database migration" />
-    <option name="LAST_COMMIT_MESSAGE" value="edit EF Core models, DbContext, and initial database migration" />
+    <MESSAGE value="copy pasted the given code from the task" />
+    <MESSAGE value="1. Register New User Function" />
+    <option name="LAST_COMMIT_MESSAGE" value="1. Register New User Function" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

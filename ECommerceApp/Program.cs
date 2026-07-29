@@ -111,7 +111,23 @@ namespace ECommerceApp
 
         static void Login()
         {
-            
+            Console.Write("Email: ");
+            string email = Console.ReadLine();
+
+            Console.Write("Password: ");
+            string password = Console.ReadLine();
+
+            User user = context.Users.FirstOrDefault(u => u.Email == email && u.Password == password);
+
+            if (user != null)
+            {
+                loggedInUserId = user.UserId;
+                Console.WriteLine($"Welcome {user.Name}!");
+            }
+            else
+            {
+                Console.WriteLine("Invalid email or password.");
+            }
         }
 
         static void AddCategory()
