@@ -24,13 +24,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1f707548-8509-425d-a246-c7203b1d9e2a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Category.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Category.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Order.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Order.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/OrderProduct.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/OrderProduct.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Product.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Product.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/Review.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/Review.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/Models/User.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Models/User.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ECommerceApp/ProjectContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/ProjectContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ECommerceApp/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ECommerceApp/Program.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -329,14 +323,6 @@
       <workItem from="1783528451502" duration="4041000" />
       <workItem from="1783569461032" duration="9279000" />
       <workItem from="1784064167188" duration="14461000" />
-    </task>
-    <task id="LOCAL-00071" summary="adjusted some parts in the code">
-      <option name="closed" value="true" />
-      <created>1783581025771</created>
-      <option name="number" value="00071" />
-      <option name="presentableId" value="LOCAL-00071" />
-      <option name="project" value="LOCAL" />
-      <updated>1783581025771</updated>
     </task>
     <task id="LOCAL-00072" summary="fixed service 5 to prevent transferring between the same account">
       <option name="closed" value="true" />
@@ -722,7 +708,15 @@
       <option name="project" value="LOCAL" />
       <updated>1785282889724</updated>
     </task>
-    <option name="localTasksCounter" value="120" />
+    <task id="LOCAL-00120" summary="edit EF Core models, DbContext, and initial database migration">
+      <option name="closed" value="true" />
+      <created>1785363449552</created>
+      <option name="number" value="00120" />
+      <option name="presentableId" value="LOCAL-00120" />
+      <option name="project" value="LOCAL" />
+      <updated>1785363449552</updated>
+    </task>
+    <option name="localTasksCounter" value="121" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -743,7 +737,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
-    <MESSAGE value="created class Room" />
     <MESSAGE value="created class guest" />
     <MESSAGE value="System Lists — declare at the top of Main()" />
     <MESSAGE value="Pre-load rooms, and changed the room list to static" />
@@ -768,7 +761,8 @@
     <MESSAGE value="OrderProduct.cs" />
     <MESSAGE value="modified the model codes" />
     <MESSAGE value="modified the Order.cs and OrderProduct.cs" />
-    <option name="LAST_COMMIT_MESSAGE" value="modified the Order.cs and OrderProduct.cs" />
+    <MESSAGE value="edit EF Core models, DbContext, and initial database migration" />
+    <option name="LAST_COMMIT_MESSAGE" value="edit EF Core models, DbContext, and initial database migration" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
