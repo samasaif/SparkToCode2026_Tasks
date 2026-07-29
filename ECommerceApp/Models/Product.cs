@@ -16,7 +16,8 @@ namespace ECommerceApp.Models
         public int Stock { get; set; }
 
         // Category (1:M)
-        [ForeignKey("Category")] public int CategoryId { get; set; }
+        [ForeignKey("Category")] 
+        public int CategoryId { get; set; }
 
         public Category Category { get; set; }
 

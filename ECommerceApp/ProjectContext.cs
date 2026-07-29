@@ -20,7 +20,7 @@ namespace ECommerceApp
         protected override void OnConfiguring(DbContextOptionsBuilder options)
         {
             options.UseSqlServer(
-                "Server=localhost,1433;Database=CompanyProjectDB;User Id=sa;Password=Sama@12345;TrustServerCertificate=True;"
+                "Server=localhost,1433;Database=ECommerceDB;User Id=sa;Password=Sama@12345;TrustServerCertificate=True;"
             );
         }
     }

@@ -5,7 +5,8 @@ namespace ECommerceApp.Models
 {
     public class Review
     {
-        [Key] public int ReviewId { get; set; }
+        [Key] 
+        public int ReviewId { get; set; }
 
         public int Rating { get; set; }
 
@@ -13,7 +14,8 @@ namespace ECommerceApp.Models
 
         public DateTime ReviewDate { get; set; }
 
-        [ForeignKey("Order")] public int OrderId { get; set; }
+        [ForeignKey("Order")] 
+        public int OrderId { get; set; }
 
         public Order Order { get; set; }
     }
