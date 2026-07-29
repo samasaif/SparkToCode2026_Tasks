@@ -1,5 +1,7 @@
 ﻿using System;
 using System.Linq;
+using ECommerceApp.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace ECommerceApp
 {
@@ -77,12 +79,39 @@ namespace ECommerceApp
 
         static void RegisterUser()
         {
-            // TODO: implement (see Part 3 requirements)
+            Console.Write("Enter Name: ");
+            string name = Console.ReadLine();
+
+            Console.Write("Enter Email: ");
+            string email = Console.ReadLine();
+
+            Console.Write("Enter Password: ");
+            string password = Console.ReadLine();
+
+            Console.Write("Enter Phone: ");
+            string phone = Console.ReadLine();
+
+            Console.Write("Enter Address: ");
+            string address = Console.ReadLine();
+
+            User user = new User
+            {
+                Name = name,
+                Email = email,
+                Password = password,
+                Phone = phone,
+                Address = address
+            };
+
+            context.Users.Add(user);
+            context.SaveChanges();
+
+            Console.WriteLine("User registered successfully!");
         }
 
         static void Login()
         {
-            // TODO: implement - on success, set loggedInUserId = <found user's Id>
+            
         }
 
         static void AddCategory()
