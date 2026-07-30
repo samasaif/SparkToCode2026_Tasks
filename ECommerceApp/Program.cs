@@ -199,7 +199,23 @@ namespace ECommerceApp
 
         static void ViewAllProducts()
         {
-            // TODO: implement
+            var products = context.Products.ToList();
+
+            if (products.Count == 0)
+            {
+                Console.WriteLine("No products found");
+                return;
+            }
+
+            foreach (var product in products)
+            {
+                Console.WriteLine("---------------------------");
+                Console.WriteLine($"ID: {product.ProductId}");
+                Console.WriteLine($"Name: {product.ProductName}");
+                Console.WriteLine($"Price: {product.Price}");
+                Console.WriteLine($"Stock: {product.Stock}");
+                Console.WriteLine($"Category ID: {product.CategoryId}");
+            }
         }
 
         static void PlaceOrder()
