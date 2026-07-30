@@ -286,10 +286,33 @@ namespace ECommerceApp
 
             Console.WriteLine("Order placed successfully!");
         }
-
+        
         static void ViewMyOrders()
         {
-            // TODO: implement - check loggedInUserId != 0 first
+            if (loggedInUserId == 0)
+            {
+                Console.WriteLine("Please login first.");
+                return;
+            }
+
+            var orders = context.Orders
+                .Where(o => o.UserId == loggedInUserId)
+                .ToList();
+
+            if (orders.Count == 0)
+            {
+                Console.WriteLine("No orders found.");
+                return;
+            }
+
+            foreach (var order in orders)
+            {
+                Console.WriteLine("---------------------");
+                Console.WriteLine($"Order ID: {order.OrderId}");
+                Console.WriteLine($"Date: {order.OrderDate}");
+                Console.WriteLine($"Total: {order.TotalAmount}");
+                Console.WriteLine($"Status: {order.Status}");
+            }
         }
 
         static void ViewOrderDetails()
