@@ -426,7 +426,15 @@ namespace ECommerceApp
 
         static void Logout()
         {
-            // TODO: implement - reset loggedInUserId back to 0
+            if (loggedInUserId == 0)
+            {
+                Console.WriteLine("No user is logged in");
+                return;
+            }
+
+            loggedInUserId = 0;
+
+            Console.WriteLine("Logged out successfully!");
         }
     }
 }
