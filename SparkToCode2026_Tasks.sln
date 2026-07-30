@@ -16,6 +16,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP Part 1", "OOP Part 1\OO
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelManagementSystem", "HotelManagementSystem\HotelManagementSystem.csproj", "{4925F320-143D-4C57-A193-E13E6D808878}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerceApp", "ECommerceApp\ECommerceApp.csproj", "{9A3403E7-2B31-4E9E-B44F-ED4E0B286DD1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -54,5 +56,9 @@ Global
 		{4925F320-143D-4C57-A193-E13E6D808878}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4925F320-143D-4C57-A193-E13E6D808878}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4925F320-143D-4C57-A193-E13E6D808878}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A3403E7-2B31-4E9E-B44F-ED4E0B286DD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A3403E7-2B31-4E9E-B44F-ED4E0B286DD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A3403E7-2B31-4E9E-B44F-ED4E0B286DD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A3403E7-2B31-4E9E-B44F-ED4E0B286DD1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
