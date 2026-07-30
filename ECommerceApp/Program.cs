@@ -77,6 +77,7 @@ namespace ECommerceApp
         // // shared "context" field declared above - never create a new
         // // AppDbContext() inside any of these functions.
 
+        // 1. Register New User
         static void RegisterUser()
         {
             Console.Write("Enter Name: ");
@@ -109,6 +110,7 @@ namespace ECommerceApp
             Console.WriteLine("User registered successfully!");
         }
 
+        // 2. Login
         static void Login()
         {
             Console.Write("Email: ");
@@ -130,6 +132,7 @@ namespace ECommerceApp
             }
         }
 
+        // 3. Add New Category
         static void AddCategory()
         {
             Console.Write("Category Name: ");
@@ -150,6 +153,7 @@ namespace ECommerceApp
             Console.WriteLine("Category added successfully!");
         }
 
+        // 4. Add New Product
         static void AddProduct()
         {
             var categories = context.Categories.ToList();
@@ -196,7 +200,8 @@ namespace ECommerceApp
 
             Console.WriteLine("Product added successfully!");
         }
-
+        
+        // 5. View All Products
         static void ViewAllProducts()
         {
             var products = context.Products.ToList();
@@ -218,6 +223,7 @@ namespace ECommerceApp
             }
         }
 
+        // 6. Place an Order
         static void PlaceOrder()
         {
             if (loggedInUserId == 0)
@@ -286,7 +292,8 @@ namespace ECommerceApp
 
             Console.WriteLine("Order placed successfully!");
         }
-        
+
+        // 7. View My Orders
         static void ViewMyOrders()
         {
             if (loggedInUserId == 0)
@@ -315,6 +322,7 @@ namespace ECommerceApp
             }
         }
 
+        // 8. View Order Details
         static void ViewOrderDetails()
         {
             Console.Write("Enter Order ID: ");
@@ -339,6 +347,7 @@ namespace ECommerceApp
             }
         }
 
+        // 9. Add a Review for an Order
         static void AddReview()
         {
             if (loggedInUserId == 0)
@@ -396,6 +405,7 @@ namespace ECommerceApp
             Console.WriteLine("Review added successfully!");
         }
 
+        // 10. View All Reviews for a Product
         static void ViewReviewsForProduct()
         {
             Console.Write("Enter Product ID: ");
@@ -424,6 +434,7 @@ namespace ECommerceApp
             }
         }
 
+        // 11. Logout
         static void Logout()
         {
             if (loggedInUserId == 0)
