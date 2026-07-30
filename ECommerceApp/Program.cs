@@ -327,23 +327,43 @@ namespace ECommerceApp
         {
             Console.Write("Enter Order ID: ");
             int orderId = int.Parse(Console.ReadLine());
+            
+            Order order = context.Orders.FirstOrDefault(o => o.OrderId == orderId);
 
-            var items = context.OrderProducts.Where(op => op.OrderId == orderId).ToList();
-
-            if (items.Count == 0)
+            if (order == null)
             {
-                Console.WriteLine("No products found");
+                Console.WriteLine("Order not found");
                 return;
             }
 
-            foreach (var item in items)
+            var orderProducts = context.OrderProducts.Where(op => op.OrderId == orderId).ToList();
+
+            Console.WriteLine("\nProducts:");
+
+            foreach (var item in orderProducts)
             {
-                Product product = context.Products.Find(item.ProductId);
+                Product product = context.Products.FirstOrDefault(p => p.ProductId == item.ProductId);
 
                 Console.WriteLine("------------------");
                 Console.WriteLine($"Product: {product.ProductName}");
                 Console.WriteLine($"Price: {product.Price}");
                 Console.WriteLine($"Quantity: {item.Quantity}");
+            }
+
+            Console.WriteLine($"\nOrder Total: {order.TotalAmount}");
+
+            Review review = context.Reviews.FirstOrDefault(r => r.OrderId == orderId);
+
+            if (review != null)
+            {
+                Console.WriteLine("\nReview:");
+                Console.WriteLine($"Rating: {review.Rating}");
+                Console.WriteLine($"Comment: {review.Comment}");
+                Console.WriteLine($"Date: {review.ReviewDate}");
+            }
+            else
+            {
+                Console.WriteLine("\nNo review for this order.");
             }
         }
 
