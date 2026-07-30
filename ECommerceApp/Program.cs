@@ -398,7 +398,30 @@ namespace ECommerceApp
 
         static void ViewReviewsForProduct()
         {
-            // TODO: implement
+            Console.Write("Enter Product ID: ");
+            int productId = int.Parse(Console.ReadLine());
+
+            var reviews = context.Reviews
+                .Join(context.OrderProducts,
+                    r => r.OrderId,
+                    op => op.OrderId,
+                    (r, op) => new { r, op })
+                .Where(x => x.op.ProductId == productId)
+                .ToList();
+
+            if (reviews.Count == 0)
+            {
+                Console.WriteLine("No reviews found");
+                return;
+            }
+
+            foreach (var item in reviews)
+            {
+                Console.WriteLine("--------------------");
+                Console.WriteLine($"Rating: {item.r.Rating}");
+                Console.WriteLine($"Comment: {item.r.Comment}");
+                Console.WriteLine($"Date: {item.r.ReviewDate}");
+            }
         }
 
         static void Logout()
