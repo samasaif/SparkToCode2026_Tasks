@@ -317,7 +317,26 @@ namespace ECommerceApp
 
         static void ViewOrderDetails()
         {
-            // TODO: implement
+            Console.Write("Enter Order ID: ");
+            int orderId = int.Parse(Console.ReadLine());
+
+            var items = context.OrderProducts.Where(op => op.OrderId == orderId).ToList();
+
+            if (items.Count == 0)
+            {
+                Console.WriteLine("No products found");
+                return;
+            }
+
+            foreach (var item in items)
+            {
+                Product product = context.Products.Find(item.ProductId);
+
+                Console.WriteLine("------------------");
+                Console.WriteLine($"Product: {product.ProductName}");
+                Console.WriteLine($"Price: {product.Price}");
+                Console.WriteLine($"Quantity: {item.Quantity}");
+            }
         }
 
         static void AddReview()
