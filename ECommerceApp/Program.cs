@@ -152,7 +152,49 @@ namespace ECommerceApp
 
         static void AddProduct()
         {
-            // TODO: implement
+            var categories = context.Categories.ToList();
+
+            if (categories.Count == 0)
+            {
+                Console.WriteLine("No categories found");
+                return;
+            }
+
+            Console.WriteLine("Categories:");
+
+            foreach (var category in categories)
+            {
+                Console.WriteLine($"{category.CategoryId}. {category.CategoryName}");
+            }
+
+            Console.Write("Choose Category ID: ");
+            int categoryId = int.Parse(Console.ReadLine());
+
+            Console.Write("Product Name: ");
+            string name = Console.ReadLine();
+
+            Console.Write("Description: ");
+            string description = Console.ReadLine();
+
+            Console.Write("Price: ");
+            decimal price = decimal.Parse(Console.ReadLine());
+
+            Console.Write("Stock: ");
+            int stock = int.Parse(Console.ReadLine());
+
+            Product product = new Product
+            {
+                ProductName = name,
+                Description = description,
+                Price = price,
+                Stock = stock,
+                CategoryId = categoryId
+            };
+
+            context.Products.Add(product);
+            context.SaveChanges();
+
+            Console.WriteLine("Product added successfully!");
         }
 
         static void ViewAllProducts()
