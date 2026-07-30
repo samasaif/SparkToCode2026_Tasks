@@ -341,7 +341,59 @@ namespace ECommerceApp
 
         static void AddReview()
         {
-            // TODO: implement - check loggedInUserId != 0 first
+            if (loggedInUserId == 0)
+            {
+                Console.WriteLine("Please login first");
+                return;
+            }
+
+            ViewMyOrders();
+
+            Console.Write("Enter Order ID: ");
+            int orderId = int.Parse(Console.ReadLine());
+
+            Order order = context.Orders.FirstOrDefault(o => o.OrderId == orderId);
+
+            if (order == null)
+            {
+                Console.WriteLine("Order not found");
+                return;
+            }
+
+            // The order must belong to the logged-in user - reject otherwise.
+            if (order.UserId != loggedInUserId)
+            {
+                Console.WriteLine("You can only review your own orders");
+                return;
+            }
+
+            // Check if a review already exists
+            Review existingReview = context.Reviews.FirstOrDefault(r => r.OrderId == orderId);
+
+            if (existingReview != null)
+            {
+                Console.WriteLine("This order already has a review");
+                return;
+            }
+
+            Console.Write("Rating (1-5): ");
+            int rating = int.Parse(Console.ReadLine());
+
+            Console.Write("Comment: ");
+            string comment = Console.ReadLine();
+
+            Review review = new Review
+            {
+                OrderId = orderId,
+                Rating = rating,
+                Comment = comment,
+                ReviewDate = DateTime.Now
+            };
+
+            context.Reviews.Add(review);
+            context.SaveChanges();
+
+            Console.WriteLine("Review added successfully!");
         }
 
         static void ViewReviewsForProduct()
