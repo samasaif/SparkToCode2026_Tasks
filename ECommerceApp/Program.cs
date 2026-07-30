@@ -220,7 +220,71 @@ namespace ECommerceApp
 
         static void PlaceOrder()
         {
-            // TODO: implement - check loggedInUserId != 0 first
+            if (loggedInUserId == 0)
+            {
+                Console.WriteLine("Please login first");
+                return;
+            }
+
+            ViewAllProducts();
+
+            Order order = new Order
+            {
+                UserId = loggedInUserId,
+                OrderDate = DateTime.Now,
+                Status = "Pending",
+                TotalAmount = 0
+            };
+
+            context.Orders.Add(order);
+            context.SaveChanges();
+
+            decimal total = 0;
+
+            while (true)
+            {
+                Console.Write("Enter Product ID (0 to finish): ");
+                int productId = int.Parse(Console.ReadLine());
+
+                if (productId == 0)
+                    break;
+
+                Product product = context.Products.Find(productId);
+
+                if (product == null)
+                {
+                    Console.WriteLine("Product not found.");
+                    continue;
+                }
+
+                Console.Write("Quantity: ");
+                int quantity = int.Parse(Console.ReadLine());
+
+                if (quantity > product.Stock)
+                {
+                    Console.WriteLine("Not enough stock");
+                    continue;
+                }
+
+                OrderProduct orderProduct = new OrderProduct
+                {
+                    OrderId = order.OrderId,
+                    ProductId = productId,
+                    Quantity = quantity
+                };
+
+                context.OrderProducts.Add(orderProduct);
+
+                product.Stock -= quantity;
+
+                total += product.Price * quantity;
+            }
+
+            order.TotalAmount = total;
+
+            context.SaveChanges();
+
+            Console.WriteLine("Order placed successfully!");
         }
 
         static void ViewMyOrders()
